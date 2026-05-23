@@ -4,6 +4,13 @@
 
 ---
 
+### Preview
+
+<img width="1892" height="949" alt="image" src="https://github.com/user-attachments/assets/4e99e5b9-5870-48c4-8b1e-25a382dd2553" />
+<img width="1114" height="578" alt="image" src="https://github.com/user-attachments/assets/47ac277b-f206-4545-ba0c-296dba2e0bbc" />
+
+---
+
 ## Overview
 
 The fsTActl package provides an integrated LabVIEW-based solution for instrument control, synchronization, and data acquisition in femtosecond transient absorption spectrometers. The codes are organized by experimental configuration and maintained in dedicated branches.
@@ -30,14 +37,6 @@ All required libraries, dependencies, and demo datasets are included in the repo
 
 ---
 
-
-### Preview
-<img width="1892" height="949" alt="image" src="https://github.com/user-attachments/assets/4e99e5b9-5870-48c4-8b1e-25a382dd2553" />
-<img width="1114" height="578" alt="image" src="https://github.com/user-attachments/assets/47ac277b-f206-4545-ba0c-296dba2e0bbc" />
-
----
-
-
 ## Notes
 
 - No additional third-party libraries are required beyond standard LabVIEW distributions.
@@ -48,6 +47,5 @@ All required libraries, dependencies, and demo datasets are included in the repo
 
 ## License
 This project is licensed under the MIT License.
-
 ## Related Tools
 - fsTAvis: Python-based Jupyter Notebooks for fs/ns-TA data processing and visualization
