@@ -1,6 +1,6 @@
 # fsTActl
 
-**fsTActl** is a collection of LabVIEW programs for device control and data acquisition in femtosecond transient absorption (fs-TA) spectroscopy systems.
+**fsTActl** is a collection of **LabVIEW** programs for device control and data acquisition in femtosecond transient absorption (fs-TA) spectroscopy systems.
 
 ---
 
