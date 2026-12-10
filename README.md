@@ -16,7 +16,10 @@ Optical Design Scheme
 Actual Optical Layout of Femtosecond Transient Absorption Spectrometer
 <!-- <img width="4032" height="3024" alt="IMG_9659" src="https://github.com/user-attachments/assets/415c0756-5ba1-440d-9399-6d8214fc9ba9" /> -->
 <!-- <img width="4032" height="3024" alt="IMG_9661" src="https://github.com/user-attachments/assets/dec23c0a-56a8-4d2c-9ce0-b232a5306847" /> -->
-<img width="323" height="432" alt="Picture1" src="https://github.com/user-attachments/assets/621e4f6a-6c1c-4640-abd7-ad7d1f213611" />
+<!-- <img width="323" height="432" alt="Picture1" src="https://github.com/user-attachments/assets/621e4f6a-6c1c-4640-abd7-ad7d1f213611" /> -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/621e4f6a-6c1c-4640-abd7-ad7d1f213611" width="485" alt="Picture1">
+</p>
 
 ---
 
